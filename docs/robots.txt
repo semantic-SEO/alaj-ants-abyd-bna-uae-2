@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://semantic-seo.github.io/alaj-ants-abyd-bna-uae-2/sitemap.xml
